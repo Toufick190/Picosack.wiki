@@ -91,5 +91,3 @@ Show appreciation to the contributors, supporters, and inspiration behind Picosa
 - [Project History](wiki/project-history.md)
 
 ---
-
-This wiki structure provides a comprehensive guide to Picosack, covering various aspects from introduction and installation to advanced topics and troubleshooting. Customize the content in each section based on the specifics of your project and the Picosack web server. Happy documenting!
