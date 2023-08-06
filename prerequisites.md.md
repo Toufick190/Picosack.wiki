@@ -41,4 +41,3 @@ If you plan to contribute to Picosack's development or access additional resourc
 By ensuring you have these prerequisites in place, you'll be well-prepared to set up and use Picosack for your IoT web development projects. Now that you have everything you need, you're ready to dive into the world of Picosack and create innovative web-enabled applications for your ESP8266 devices!
 
 ---
-This `prerequisites.md` file outlines the prerequisites required to effectively use Picosack for IoT web development projects. Ensure that users have the necessary tools and knowledge before they start working with Picosack. Feel free to customize this file based on your specific project and audience. Happy coding!
