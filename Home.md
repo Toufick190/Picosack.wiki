@@ -76,18 +76,13 @@ Encountering issues with Picosack? This section provides solutions and troublesh
 - [Common Problems and Solutions](wiki/common-problems-solutions.md)
 - [Debugging Picosack Applications](wiki/debugging-picosack-applications.md)
 
-## Resources
 
-Access additional resources, documentation, and community support related to Picosack.
-
-- [Documentation](https://github.com/your-username/picosack/docs)
-- [Community Forum](https://github.com/your-username/picosack/discussions)
 
 ## Acknowledgements
 
 Show appreciation to the contributors, supporters, and inspiration behind Picosack's development.
 
 - [Contributors](wiki/contributors.md)
-- [Project History](wiki/project-history.md)
+
 
 ---
